@@ -9,7 +9,7 @@ This repository is a personal learning project where I explore C programming con
 
 | No. | Game | Description | Status |
 |---|---|---|---|
-| 1 | [Nim](Nim/README.md) | A two-player strategy game where players take turns removing matchsticks from three piles. | Completed |
+| 1 | [nim](nim/README.md) | A two-player strategy game where players take turns removing matchsticks from three piles. | Completed |
 | 2 | [Tic-Tac-Toe](Tic-Tac-Toe/README.md) | A two-player game played on a 3×3 grid. The first player to get three symbols in a row, column, or diagonal wins. | Completed |
 | 3 | Connect Four | A two-player game where players try to connect four symbols in a row. | Planned |
 | 4 | More Games | New games will be added as the project develops. | Coming Soon |
